@@ -1,0 +1,7 @@
+﻿pair_id,object_id,reference_frame,target_frame,annotation_status
+obj_001_00_01,obj_001,00,01,manual_v0
+obj_001_00_02,obj_001,00,02,manual_v0
+posters_00_01,posters,00,01,reviewed_manual
+cafe_tiles_00_01,cafe_tiles,00,01,reviewed_manual
+cafe_tiles_00_02,cafe_tiles,00,02,reviewed_manual
+cafe_tiles_00_03,cafe_tiles,00,03,reviewed_manual
