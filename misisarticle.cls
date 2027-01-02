@@ -83,38 +83,7 @@
   ]%
   \newfontfamily\cyrillicfonttt{Courier New}%
 }{%
-  % Если Times New Roman не установлен (обычный Linux), fontconfig не видит
-  % семейство «TeX Gyre Termes», пока файлы не открыты по имени из бандла Tectonic.
-  \setmainfont{texgyretermes}[
-    Extension=.otf,
-    UprightFont=*-regular,
-    BoldFont=*-bold,
-    ItalicFont=*-italic,
-    BoldItalicFont=*-bolditalic,
-    Ligatures=TeX,
-  ]%
-  \newfontfamily\cyrillicfont{texgyretermes}[
-    Extension=.otf,
-    UprightFont=*-regular,
-    BoldFont=*-bold,
-    ItalicFont=*-italic,
-    BoldItalicFont=*-bolditalic,
-    Ligatures=TeX,
-  ]%
-  \newfontfamily\cyrillicfontsf{texgyretermes}[
-    Extension=.otf,
-    UprightFont=*-regular,
-    BoldFont=*-bold,
-    ItalicFont=*-italic,
-    BoldItalicFont=*-bolditalic,
-  ]%
-  \newfontfamily\cyrillicfonttt{texgyrecursor}[
-    Extension=.otf,
-    UprightFont=*-regular,
-    BoldFont=*-bold,
-    ItalicFont=*-italic,
-    BoldItalicFont=*-bolditalic,
-  ]%
+  \setmainfont{Liberation Serif}\newfontfamily\cyrillicfont{Liberation Serif}\newfontfamily\cyrillicfontsf{Liberation Serif}\newfontfamily\cyrillicfonttt{Liberation Mono}
 }
 
 \setlength{\parindent}{0.51cm}
